@@ -184,16 +184,16 @@ Deletes an owner if no pets reference them (`204 No Content`), returning `409 Co
 ```json
 // Request
 {
-  "fullName": "Andrei Kurt Chu Hap",
-  "email": "andrei@lorma.edu",
+  "fullName": "ESPIRITU JUDE NICCOLO",
+  "email": "nicco@lorma.edu",
   "phone": "09171234567"
 }
 
 // Response
 {
   "id": 1,
-  "fullName": "Andrei Kurt Chu Hap",
-  "email": "andrei@lorma.edu",
+  "fullName": "ESPIRITU JUDE NICCOLO",
+  "email": "nicco@lorma.edu",
   "phone": "09171234567"
 }
 ```
