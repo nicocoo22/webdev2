@@ -1,8 +1,8 @@
 # WEBDEV2 Week 13 — F1 Checkpoint
 
 **Student:** Andrei Kurt Chu Hap (3102379)  
-**WEBDEV2 Branch:** `week13` (`https://github.com/andreikurtchuhap-debug/WEBDEV2/tree/week13`)  
-**Related INFOMAN1 Folder:** `week13/` (`https://github.com/andreikurtchuhap-debug/INFOMAN1/tree/main/week13`)
+**WEBDEV2 Branch:** `week13` (`https://github.com/nicocoo22/webdev2.git`)  
+
 
 ---
 
