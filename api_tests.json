@@ -57,7 +57,7 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"fullName\": \"Andrei Kurt Chu Hap\",\n  \"email\": \"andrei.collection@lorma.edu\",\n  \"phone\": \"09171234567\"\n}"
+          "raw": "{\n  \"fullName\": \"ESPIRITU JDUE NICCOLO\",\n  \"email\": \"judeniccolo.espiritu@lorma.edu\",\n  \"phone\": \"09171234667\"\n}"
         },
         "url": "{{baseUrl}}/api/owners"
       }
@@ -82,7 +82,7 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"fullName\": \"Andrei\",\n  \"email\": \"not-an-email\",\n  \"phone\": \"09171234567\"\n}"
+          "raw": "{\n  \"fullName\": \"nico\",\n  \"email\": \"not-an-email\",\n  \"phone\": \"09171234667\"\n}"
         },
         "url": "{{baseUrl}}/api/owners"
       }
