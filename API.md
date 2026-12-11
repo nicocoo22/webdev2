@@ -165,16 +165,16 @@ Creates a new pet owner with Bean Validation (`201 Created` + `Location`, `400 B
 ```json
 // Request
 {
-  "fullName": "Andrei Kurt Chu Hap",
-  "email": "andrei@lorma.edu",
+  "fullName": "ESPIRITU JUDE NICCOLO",
+  "email": "judeniccolo.espiritu@lorma.edu",
   "phone": "09171234567"
 }
 
 // Response
 {
   "id": 1,
-  "fullName": "Andrei Kurt Chu Hap",
-  "email": "andrei@lorma.edu",
+  "fullName": "ESPIRITU JUDE NICCOLO",
+  "email": "judeniccolo.espiritu@lorma.edu",
   "phone": "09171234567"
 }
 ```
